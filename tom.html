@@ -1,190 +1,194 @@
 <!DOCTYPE html>
+<html lang="en">
 <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tom Project</title>
-    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
-	<link rel="stylesheet" type="text/css" href="http://yui.yahooapis.com/3.11.0/build/cssnormalize/cssnormalize-min.css">
     <link rel="stylesheet" type="text/css" href="css/style.css">
-    <link rel="stylesheet" type="text/css" href="css/tom_style.css">
+    <link rel="stylesheet" type="text/css" href="css/project_style.css">
 </head>
 <body>
-    <!-- Poster -->
-    <section class="tom-poster">
-        <h1 class="tom-poster__title">Tom</h1>
-        <h3 class="tom-poster__type">Android application</h3>
-        <h5 class="tom-poster__description">
-            My two years side-project, a mobile application for 
-            managing flashcard, playing with them for learning any languages
-            <br>
-            Besides, I create a English-Vietnamese dictionary for it with
-            over 10000 of words
-        </h5>
-	</section>
+    <nav class="global-nav">
+        <div class="global-nav__inner">
+            <a class="global-nav__brand" href="index.html">Tang Tan Tai</a>
+            <ul class="global-nav__links">
+                <li><a href="index.html#projects">Projects</a></li>
+                <li><a class="active" href="tom.html">Tom</a></li>
+                <li><a href="fem.html">FEM</a></li>
+            </ul>
+        </div>
+    </nav>
 
-    <section id="tom-description">
-        <!-- Features -->
-        <section class="tom-features">
-            <div class="tom-features__description-section">
-                <h1 class="section_title">Features</h1>
-                <p>Create flashcard (can have both text and image)</p>
-                <p>Manage flashcard, group them into sets</p>
-                <p>Playing flashcard with four playing modes:</p>
-                <p class="ml-3"><span class="mr-3">-</span><span>Basic</span></p>
-                <p class="ml-3"><span class="mr-3">-</span><span>Puzzle</span></p>
-                <p class="ml-3"><span class="mr-3">-</span><span>Writing</span></p>
-                <p class="ml-3"><span class="mr-3">-</span><span>Quiz</span></p>
-                <p>English - Vietnamese dictionary</p>
-                <p>Translate with Google (unavailable now)</p>
-                <p>Create flashcard from translation</p>
-                <p>Floating dictionary as Bubble chat of Messenger app</p>
-                <p>Change UI theme</p>
+    <main>
+        <!-- Poster -->
+        <section class="tile tile--black project-hero">
+            <div class="tile__inner text-center">
+                <span class="eyebrow">Android application</span>
+                <h1 class="hero-display">Tom</h1>
+                <p class="lead-airy project-hero__desc">
+                    My two-year side project: a mobile app for managing flashcards and playing
+                    with them to learn any language. It ships with an English–Vietnamese
+                    dictionary of over 10,000 words.
+                </p>
+                <div class="btn-row btn-row--center">
+                    <a class="btn btn--primary" href="#features">See features</a>
+                    <a class="btn btn--secondary" href="https://github.com/tangtaidvlp/Tom" target="_blank">View on GitHub</a>
+                </div>
             </div>
-            <iframe class="tom-video" src="https://www.youtube.com/embed/j-URkZXP-jE?rel=0" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-        </section> 
-        
+        </section>
 
-        <!-- Used technology -->
-        <section class="tom-technology image-section">
-            <h1 class="section_title">Technology</h1>
-            <span class="technology__title">Framework</span> 
-            <span class="technology__value"> Android</span> <br>
+        <!-- Features -->
+        <section id="features" class="tile tile--light">
+            <div class="tile__inner feature-split">
+                <div>
+                    <h2 class="display-lg tile__header">Features.</h2>
+                    <ul class="list">
+                        <li>Create flashcards with text and images</li>
+                        <li>Manage flashcards and group them into sets</li>
+                        <li>Play flashcards in four modes: Basic, Puzzle, Writing, Quiz</li>
+                        <li>English–Vietnamese dictionary</li>
+                        <li>Translate with Google (no longer available)</li>
+                        <li>Create flashcards from a translation</li>
+                        <li>Floating dictionary, like Messenger chat bubbles</li>
+                        <li>Switchable UI themes</li>
+                    </ul>
+                </div>
+                <iframe class="product-shot tom-video" src="https://www.youtube.com/embed/j-URkZXP-jE?rel=0" title="Tom demo video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+        </section>
 
-            <span class="technology__title">Used language</span> 
-            <span class="technology__value"> Kotlin</span> <br>
-
-            <span class="technology__title">Local database</span> 
-            <span class="technology__value"> Room library & SQL-Lite </span> <br>
-
-            <span class="technology__title">Architecture</span> 
-            <span class="technology__value"> MVVM</span> <br>
-
-            <span class="technology__title">DI library</span> 
-            <span class="technology__value"> Dagger</span> <br>
-        </section> 
+        <!-- Technology -->
+        <section class="tile tile--parchment">
+            <div class="tile__inner tile__inner--narrow">
+                <h2 class="display-lg tile__header">Technology.</h2>
+                <dl class="spec-list">
+                    <div><dt>Framework</dt><dd>Android</dd></div>
+                    <div><dt>Language</dt><dd>Kotlin</dd></div>
+                    <div><dt>Local database</dt><dd>Room &amp; SQLite</dd></div>
+                    <div><dt>Architecture</dt><dd>MVVM</dd></div>
+                    <div><dt>DI library</dt><dd>Dagger</dd></div>
+                </dl>
+            </div>
+        </section>
 
         <!-- My role -->
-        <section class="tom-role image-section">
-            <h1 class="section_title">My role</h1>
-            <p>I was not lonely when starting this project. I suggested this idea to my friend and we worked together to build this app at the early stage. But then my friend did not feel interested in this project anymore so he decided to leave.</p>
-            <p>So I am responsible for building 95% of this app, with a little hope that I can publish it on Google Play Store (it failed). It takes 2 years because the first version of this app is very simple. There were only 3 buttons on home screen.
-                Actually, I researched and referenced to another app (like TFlat) for improving my app functions 
-                and I did refactor this project idea and UI up to 5 times to come up with 
-                this final version. These time really help me increase my design skill.
-            </p>
-            <p><i>As I said, I did almost everything in this project. Code, UI and Database Design</i></p>
-        </section> 
+        <section class="tile tile--light">
+            <div class="tile__inner tile__inner--narrow">
+                <h2 class="display-lg tile__header">My role.</h2>
+                <p>I didn't start this project alone. I pitched the idea to a friend and we built the early version together, but he lost interest and left.</p>
+                <p>From then on I built about 95% of the app, hoping to publish it on the Google Play Store (that didn't work out). It took two years because the first version was very simple: just three buttons on the home screen. I studied other apps such as TFlat to improve mine, and reworked the idea and UI up to five times before reaching this final version. That process really sharpened my design skills.</p>
+                <p class="muted"><i>I did almost everything in this project: code, UI and database design.</i></p>
+            </div>
+        </section>
 
         <!-- Basic UIs -->
-        <section class="tom-basic-ui image-section">
-            <h1 class="section_title text-center">Basic UI</h1>
-            <div class="row image-row">
-                <div class="tom-image col-3 --js" onmouseover="onImageHover(this)" onmouseout="onImageOut(this)">
-                    <h4 class="tom-image__title">Main menu</h4>
-                    <img class="tom-image__image" src="image/tom-main-menu.png">
-                </div>
-                <div class="tom-image col-3 --js" onmouseover="onImageHover(this)" onmouseout="onImageOut(this)">
-                    <h4 class="tom-image__title">Create flashcard</h4>
-                    <img class="tom-image__image" src="image/tom-create-flashcard.png">
-                </div>
-                <div class="tom-image col-3 --js" onmouseover="onImageHover(this)" onmouseout="onImageOut(this)">
-                    <h4 class="tom-image__title">En-Vi Dictionary</h4>
-                    <img class="tom-image__image" src="image/tom-dictionary.png">
-                </div>
-                <div class="tom-image col-3 --js" onmouseover="onImageHover(this)" onmouseout="onImageOut(this)">
-                    <h4 class="tom-image__title">Vocabulary detail</h4>
-                    <img class="tom-image__image" src="image/tom-vocabulary.png">
+        <section class="tile tile--parchment">
+            <div class="tile__inner--wide">
+                <h2 class="display-lg tile__header text-center">Basic UI.</h2>
+                <div class="gallery">
+                    <figure class="tom-image --js" onmouseover="onImageHover(this)" onmouseout="onImageOut(this)">
+                        <img class="product-shot" src="image/tom-main-menu.png" alt="">
+                        <figcaption>Main menu</figcaption>
+                    </figure>
+                    <figure class="tom-image --js" onmouseover="onImageHover(this)" onmouseout="onImageOut(this)">
+                        <img class="product-shot" src="image/tom-create-flashcard.png" alt="">
+                        <figcaption>Create flashcard</figcaption>
+                    </figure>
+                    <figure class="tom-image --js" onmouseover="onImageHover(this)" onmouseout="onImageOut(this)">
+                        <img class="product-shot" src="image/tom-dictionary.png" alt="">
+                        <figcaption>En–Vi dictionary</figcaption>
+                    </figure>
+                    <figure class="tom-image --js" onmouseover="onImageHover(this)" onmouseout="onImageOut(this)">
+                        <img class="product-shot" src="image/tom-vocabulary.png" alt="">
+                        <figcaption>Vocabulary detail</figcaption>
+                    </figure>
                 </div>
             </div>
-        </section> 
+        </section>
 
         <!-- Flashcard playing mode -->
-        <section class="tom-playing-mode-ui image-section">
-            <h1 class="section_title text-center">Flashcard playing mode</h1>
-            <div class="row image-row">
-                <div class="tom-image col-3 --js" onmouseover="onImageHover(this)" onmouseout="onImageOut(this)">
-                    <h4 class="tom-image__title">Basic mode</h4>
-                    <img class="tom-image__image" src="image/tom-basic-mode.png">
-                </div>
-                <div class="tom-image col-3 --js" onmouseover="onImageHover(this)" onmouseout="onImageOut(this)">
-                    <h4 class="tom-image__title">Puzzle mode</h4>
-                    <img class="tom-image__image" src="image/tom-puzzle-mode.png">
-                </div>
-                <div class="tom-image col-3 --js" onmouseover="onImageHover(this)" onmouseout="onImageOut(this)">
-                    <h4 class="tom-image__title">Writing mode</h4>
-                    <img class="tom-image__image" src="image/tom-writing-mode.png">
-                </div>
-                <div class="tom-image col-3 --js" onmouseover="onImageHover(this)" onmouseout="onImageOut(this)">
-                    <h4 class="tom-image__title">Quiz mode</h4>
-                    <img class="tom-image__image" src="image/tom-quiz-mode.png">
+        <section class="tile tile--dark">
+            <div class="tile__inner--wide">
+                <h2 class="display-lg tile__header text-center">Flashcard playing modes.</h2>
+                <div class="gallery">
+                    <figure class="tom-image --js" onmouseover="onImageHover(this)" onmouseout="onImageOut(this)">
+                        <img class="product-shot" src="image/tom-basic-mode.png" alt="">
+                        <figcaption>Basic mode</figcaption>
+                    </figure>
+                    <figure class="tom-image --js" onmouseover="onImageHover(this)" onmouseout="onImageOut(this)">
+                        <img class="product-shot" src="image/tom-puzzle-mode.png" alt="">
+                        <figcaption>Puzzle mode</figcaption>
+                    </figure>
+                    <figure class="tom-image --js" onmouseover="onImageHover(this)" onmouseout="onImageOut(this)">
+                        <img class="product-shot" src="image/tom-writing-mode.png" alt="">
+                        <figcaption>Writing mode</figcaption>
+                    </figure>
+                    <figure class="tom-image --js" onmouseover="onImageHover(this)" onmouseout="onImageOut(this)">
+                        <img class="product-shot" src="image/tom-quiz-mode.png" alt="">
+                        <figcaption>Quiz mode</figcaption>
+                    </figure>
                 </div>
             </div>
-        </section> 
+        </section>
 
         <!-- Others UIs -->
-        <section class="tom-other-ui image-section">
-            <h1 class="section_title text-center">Others UI</h1>
-            <div class="row image-row">
-                <div class="tom-image col-3 --js" onmouseover="onImageHover(this)" onmouseout="onImageOut(this)">
-                    <h4 class="tom-image__title">Main menu</h4>
-                    <img class="tom-image__image" src="image/tom-add-flashcard.png">
-                </div>
-                <div class="tom-image col-3 --js" onmouseover="onImageHover(this)" onmouseout="onImageOut(this)">
-                    <h4 class="tom-image__title">Create flashcard</h4>
-                    <img class="tom-image__image" src="image/tom-navigation-bar.png">
-                </div>
-                <div class="tom-image col-3 --js" onmouseover="onImageHover(this)" onmouseout="onImageOut(this)">
-                    <h4 class="tom-image__title">En-Vi Dictionary</h4>
-                    <img class="tom-image__image" src="image/tom-flashcard-list.png">
-                </div>
-                <div class="tom-image col-3 --js" onmouseover="onImageHover(this)" onmouseout="onImageOut(this)">
-                    <h4 class="tom-image__title">Vocabulary detail</h4>
-                    <img class="tom-image__image" src="image/tom-floating-dictionary.png">
+        <section class="tile tile--parchment">
+            <div class="tile__inner--wide">
+                <h2 class="display-lg tile__header text-center">Other UI.</h2>
+                <div class="gallery">
+                    <figure class="tom-image --js" onmouseover="onImageHover(this)" onmouseout="onImageOut(this)">
+                        <img class="product-shot" src="image/tom-add-flashcard.png" alt="">
+                        <figcaption>Add flashcard</figcaption>
+                    </figure>
+                    <figure class="tom-image --js" onmouseover="onImageHover(this)" onmouseout="onImageOut(this)">
+                        <img class="product-shot" src="image/tom-navigation-bar.png" alt="">
+                        <figcaption>Navigation bar</figcaption>
+                    </figure>
+                    <figure class="tom-image --js" onmouseover="onImageHover(this)" onmouseout="onImageOut(this)">
+                        <img class="product-shot" src="image/tom-flashcard-list.png" alt="">
+                        <figcaption>Flashcard list</figcaption>
+                    </figure>
+                    <figure class="tom-image --js" onmouseover="onImageHover(this)" onmouseout="onImageOut(this)">
+                        <img class="product-shot" src="image/tom-floating-dictionary.png" alt="">
+                        <figcaption>Floating dictionary</figcaption>
+                    </figure>
                 </div>
             </div>
-        </section> 
+        </section>
 
         <!-- Reference -->
-        <section class="reference_section image-section text-center">
-            <h1 class="section_title">Reference</h1>
-            <a href="https://github.com/tangtaidvlp/Tom" target="_blank">Github repository</a>
-            
+        <section class="tile tile--light">
+            <div class="tile__inner text-center">
+                <h2 class="display-md thanks-word">Thank you for reading.</h2>
+                <div class="btn-row btn-row--center">
+                    <a class="btn btn--primary" href="https://github.com/tangtaidvlp/Tom" target="_blank">GitHub repository</a>
+                    <a class="btn btn--secondary" href="index.html#projects">All projects</a>
+                </div>
+            </div>
         </section>
-        
-        <h4 class="thanks-word text-center">Thank you for reading</h4>
-        <h4 class="btn-back text-center" onclick="back()">Back</a></h4>
-
-    </section>
+    </main>
 
     <footer>
-		<div class="footer_nav">
-			<a class="footer_nav__link" href="index.html">Project</a>
-		</div>
+        <div class="footer__inner">
+            <div class="footer__top">
+                <div class="footer__nav">
+                    <a href="index.html#projects">Projects</a>
+                    <a href="index.html#about">About</a>
+                    <a href="fem.html">FPT Event Management</a>
+                </div>
+                <div class="footer_social_media">
+                    <a target="_blank" href="https://www.facebook.com/tangtantai.shortdog"><img class="ic_social_media" src="image/icon-facebook.svg" alt="Facebook"></a>
+                    <a target="_blank" href="https://github.com/tangtaidvlp"><img class="ic_social_media" src="image/icon-github.svg" alt="GitHub"></a>
+                    <a target="_blank" href="https://www.linkedin.com/in/tommytang2106/"><img class="ic_social_media" src="image/icon-linkedin.svg" alt="LinkedIn"></a>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>Phone: 0795-895-430 · Email: tommytaitang@gmail.com</p>
+                <p>Copyright © 2021 Tang Tan Tai</p>
+            </div>
+        </div>
+    </footer>
 
-		<div class="footer_social_media">
-			<a target="_blank" href="https://www.facebook.com/tangtantai.shortdog">
-				<img id="btn_facebook" class="ic_social_media" src="image/icon-facebook.svg">
-			</a>
-
-			<a target="_blank" href="https://github.com/tangtaidvlp">
-				<img id="btn_github" class="ic_social_media" src="image/icon-github.svg">
-			</a>
-
-			<a target="_blank" href="https://www.linkedin.com/in/tommytang2106/">
-				<img id="btn_linkedin" class="ic_social_media" src="image/icon-linkedin.svg">
-			</a>
-		</div>
-
-		<div class="footer_contact_infor">
-			<p>Phone: 0795-895-430</p>
-			<p>Email: tommytaitang@gmail.com</p>
-		</div>
-
-		<p class="copy-right">Copyright © 2021 Tang Tan Tai</p>
-	</footer>
-
-    <script src="js/code.js"></script>
     <script src="js/tom_code.js"></script>
-    <!-- <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js" integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN" crossorigin="anonymous"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js" integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous"></script>
-    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js" integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous"></script> -->
-
 </body>
+</html>

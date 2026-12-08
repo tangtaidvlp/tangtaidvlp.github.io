@@ -1,8 +1,9 @@
 <!DOCTYPE html>
+<html lang="en">
 <head>
+	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<meta property="og:image" content="image/link-thumbnail.png">
-	<link rel="stylesheet" type="text/css" href="http://yui.yahooapis.com/3.11.0/build/cssnormalize/cssnormalize-min.css">
 	<link rel="stylesheet" type="text/css" href="css/style.css">
 	<link rel="stylesheet" type="text/css" href="css/index_style.css">
 	<title>Tommy Portfolio</title>
@@ -10,165 +11,171 @@
 <body>
 
 	<!-- Navigation bar -->
-	<nav class="nav-bar">
-		<ul class="nav-link-list">
-			<li id="nav-project" class="nav-link active">
-				<a onclick="scrollToProjectSection()">Project</a>
-			</li>
-			<li id="nav-about" class="nav-link">
-				<a onclick="scrollToAboutSection()">About</a>
-			</li>
-		</ul>
+	<nav class="global-nav">
+		<div class="global-nav__inner">
+			<a class="global-nav__brand" href="index.html">Tang Tan Tai</a>
+			<ul class="global-nav__links">
+				<li id="nav-project" class="active"><a href="#projects">Projects</a></li>
+				<li id="nav-about"><a href="#about">About</a></li>
+			</ul>
+		</div>
 	</nav>
 
-	<section class="briefly-information">
-		<div class="background"></div>
-		<img class="background-decoration" src="image/projectile-background.png">
-		
-		<!-- Name & Job title -->
-		<div class="information">
-			<h1 class="infor_name">Tang Tan Tai</h1>
-			<h3 class="infor_job_title">Fullstack Java Web Developer</h3>
-		</div>
-	</section>
-
-	<section id="content-section">
-		<p id="project-title-scroll-target" ></p>
-		<div id="project-title" class="full-screen-title">
-			<h3 class="text-center">Project</h3>
-			<!-- <img class="down-arrow-ic" src="image/icon-down-arrow.svg"> -->
-		</div>
-	
-		<!-- Tom description -->
-		<p id="tom-scroll-target"></p>
-		<section id="tom_section" class="description_section">
-			<div class="left_section">
-				<img class="project-title" src="image/tom-title.svg">
-				<p class="project-description mt-0">
-					My two years side-project, a mobile application for 
-					managing flashcard, playing with them for learning any languages.
-					Besides, I create a English-Vietnamese dictionary for it with
-					over 10000 of words</p>
-				<a class="more-detail-button more-detail--right more-detail--down" href="tom.html">More detail</a>
-			</div>
-			<div class="right_section">
-				<img class="tom_image tom_image__image_1" src="image/tom-yellow-image.png">
-				<img class="tom_image tom_image__image_2" src="image/tom-blue-image.png">
-			</div>
-		</section>
-	
-		<!-- FPT Event Management description -->
-		<p id="fem-scroll-target"></p>
-		<section id="fem_section" class="description_section">
-			<div class="fem__left_section">
-				<img class="fem_image fem_image__image_1" src="image/fem_main_image.png">
-			</div>
-			<div class="fem__right_section">
-				<img class="project-title mb-3" src="image/fem-title.svg">
-				<p class="project-description mt-0 text-right">
-					My team project, a preparation for the incoming OJT.
-					An application for FPT Event Event organizers to post their 
-					event on and everyone else can view, interact with them 	
-				</p>
-				<a class="more-detail-button more-detail--right" href="fem.html">More detail</a>
-			</div>
-		</section>
-	
-	
-		<!-- About me  -->
-		<p id="about-title-scroll-target" ></p>
-		<p id="about_me"></p>
-	
-		<div class="full-screen-title ">
-			<h3 class="text-center">About</h3>
-			<!-- <img class="down-arrow-ic" src="image/icon-down-arrow.svg"> -->
-		</div>
-	
-		<h4 id="my-story-title" class="about_me__sub-title text-center">My story</h4>
-		<section id="about-me-section" class="description_section">
-			<div class="personal_infor">
-				<div class="my_avatar__decor col-4"></div>
-				<img class="my_avatar" src="image/image-my-avatar.png">
-				<div class="my_avatar__decor col-4"></div>
-			</div>
-			<p class="my_description" style="line-height: 1.3;">
-				I stepped into the Programming world in 2016 by the inspiration of my best friend. 
-				Getting started with Java and Mobile Android development. 
-				It was about 4 years until June 2021 I decided to leave Mobile programming 
-				and change my target to become a Web Full Stack developer. Although I am very new to Web development, 
-				I do believe that with my abilities and experiences with programming so far, I can reach what I want.
-			</p>
-	
-			<!-- Tech icon -->
-			<section id="tech-icon-section" class=""></section>
-				<h4 class="about_me__sub-title text-center">Thing I know and more</h4>
-				<div class="tech-icon-row">
-					<img class="tech-icon" src="image/icon-java.png">
-					<img class="tech-icon" src="image/icon-spring.png">
-					<img class="tech-icon" src="image/icon-kotlin.png">
-					<img class="tech-icon" src="image/icon-c-sharp.png">
-					<img class="tech-icon" src="image/icon-js.png">
-					<img class="tech-icon" src="image/icon-html.png">
-					<img class="tech-icon" src="image/icon-css.png">
-					<img class="tech-icon" src="image/icon-android.png">
-					<img class="tech-icon" src="image/icon-dot-net-core.png">
-					<img class="tech-icon" src="image/icon-sql.png">
-					<img class="tech-icon" src="image/icon-firebase.png">
-					<img class="tech-icon" src="image/icon-figma.png">
+	<main>
+		<!-- Hero -->
+		<section class="tile tile--light hero">
+			<div class="tile__inner text-center">
+				<span class="eyebrow">Portfolio</span>
+				<h1 class="hero-display">Tang Tan Tai</h1>
+				<p class="lead hero__subtitle">Fullstack Java Web Developer.</p>
+				<div class="btn-row btn-row--center">
+					<a class="btn btn--primary" href="#projects">View projects</a>
+					<a class="btn btn--secondary" href="#about">About me</a>
 				</div>
-			</section>
-	
-			<!-- Achievement  -->
-			<section id="achievement-section" class="description_section">
-				<h4 class="about_me__sub-title text-center">Little achievement</h4>
-				<img class="my_achieve_image" src="image/image-my-archievement.png">
-				<p class="my_achieve_description">
-					Got a 3rd prize in the “Vietnam Science and Engineering Fair” with 
-					the Learning Support mobile application. My friend uses Firebase to build 
-					a Newsfeed where student post their posts on there and everybody else can view it.
-					I build other features as searching for chemical equations 
-					(by crawling data from a page on the internet), using the Android Canvas to create a 
-					tool that can draw graphs of a mathematic function, find solutions to mathematic equations, 
-					and some more features. 
-					For some reason, I lost the source code of this application.
+			</div>
+		</section>
+
+		<!-- Projects header -->
+		<section id="projects" class="tile tile--parchment section-intro">
+			<div class="tile__inner text-center">
+				<h2 class="display-lg">Projects.</h2>
+				<p class="lead-airy muted mb-0">Things I designed and built end to end.</p>
+			</div>
+		</section>
+
+		<!-- Tom -->
+		<section id="tom_section" class="tile tile--light">
+			<div class="tile__inner project-split">
+				<div class="project-split__text">
+					<span class="eyebrow">Android application</span>
+					<h3 class="display-lg">Tom</h3>
+					<p class="lead-airy">
+						My two-year side project: a mobile app for managing flashcards and
+						playing with them to learn any language. It ships with an
+						English–Vietnamese dictionary of over 10,000 words.
+					</p>
+					<div class="btn-row">
+						<a class="btn btn--primary" href="tom.html">Learn more</a>
+						<a class="link-more btn-link" href="https://github.com/tangtaidvlp/Tom" target="_blank">View source</a>
+					</div>
+				</div>
+				<div class="project-split__media phone-pair">
+					<img class="product-shot phone-pair__front" src="image/tom-yellow-image.png" alt="Tom puzzle mode screen">
+					<img class="product-shot phone-pair__back" src="image/tom-blue-image.png" alt="Tom flashcard screen">
+				</div>
+			</div>
+		</section>
+
+		<!-- FPT Event Management -->
+		<section id="fem_section" class="tile tile--dark">
+			<div class="tile__inner text-center">
+				<span class="eyebrow">Java Web application</span>
+				<h3 class="display-lg">FPT Event Management</h3>
+				<p class="lead-airy fem-intro">
+					A team project built to prepare for our OJT. Event organizers post
+					their events, and everyone else can view and interact with them.
 				</p>
-			</section>
-	
-			<h4 class="thanks-word text-center">Thank you for reading</h4>
-	</section>
-	
+				<div class="btn-row btn-row--center">
+					<a class="btn btn--primary" href="fem.html">Learn more</a>
+					<a class="link-more btn-link" href="https://github.com/SWP-Group1/EventManagement" target="_blank">View source</a>
+				</div>
+			</div>
+			<div class="tile__inner--wide fem-shot">
+				<img class="product-shot" src="image/fem_main_image.png" alt="FPT Event Management news feed">
+			</div>
+		</section>
+
+		<!-- About -->
+		<section id="about" class="tile tile--parchment section-intro">
+			<div class="tile__inner text-center">
+				<h2 class="display-lg">About.</h2>
+				<p class="lead-airy muted mb-0">A little about how I got here.</p>
+			</div>
+		</section>
+
+		<!-- My story -->
+		<section id="about-me-section" class="tile tile--light">
+			<div class="tile__inner story">
+				<img class="story__avatar" src="image/image-my-avatar.png" alt="Tang Tan Tai">
+				<div>
+					<span class="eyebrow">My story</span>
+					<p class="lead-airy mb-0">
+						I stepped into programming in 2016, inspired by my best friend,
+						starting with Java and Android development. About four years later,
+						in June 2021, I left mobile to focus on becoming a full-stack web developer.
+						I'm new to the web, but my experience so far tells me I can get where I want to go.
+					</p>
+				</div>
+			</div>
+		</section>
+
+		<!-- Tech icons -->
+		<section id="tech-icon-section" class="tile tile--parchment">
+			<div class="tile__inner text-center">
+				<h3 class="display-md tile__header">Things I know, and more.</h3>
+				<div class="tech-grid">
+					<figure><img src="image/icon-java.png" alt=""><figcaption>Java</figcaption></figure>
+					<figure><img src="image/icon-spring.png" alt=""><figcaption>Spring</figcaption></figure>
+					<figure><img src="image/icon-kotlin.png" alt=""><figcaption>Kotlin</figcaption></figure>
+					<figure><img src="image/icon-c-sharp.png" alt=""><figcaption>C#</figcaption></figure>
+					<figure><img src="image/icon-js.png" alt=""><figcaption>JavaScript</figcaption></figure>
+					<figure><img src="image/icon-html.png" alt=""><figcaption>HTML</figcaption></figure>
+					<figure><img src="image/icon-css.png" alt=""><figcaption>CSS</figcaption></figure>
+					<figure><img src="image/icon-android.png" alt=""><figcaption>Android</figcaption></figure>
+					<figure><img src="image/icon-dot-net-core.png" alt=""><figcaption>.NET Core</figcaption></figure>
+					<figure><img src="image/icon-sql.png" alt=""><figcaption>SQL</figcaption></figure>
+					<figure><img src="image/icon-firebase.png" alt=""><figcaption>Firebase</figcaption></figure>
+					<figure><img src="image/icon-figma.png" alt=""><figcaption>Figma</figcaption></figure>
+				</div>
+			</div>
+		</section>
+
+		<!-- Achievement -->
+		<section id="achievement-section" class="tile tile--dark">
+			<div class="tile__inner text-center">
+				<span class="eyebrow">Little achievement</span>
+				<h3 class="display-lg">3rd prize, Vietnam Science and Engineering Fair.</h3>
+				<img class="product-shot achieve__image" src="image/image-my-archievement.png" alt="Science fair award">
+				<p class="achieve__text">
+					We won with a learning-support mobile app. My friend built a Firebase news feed
+					where students post and everyone can read. I built the rest: chemical-equation search
+					(by crawling data from a website), a function-graph plotter on Android Canvas,
+					an equation solver, and a few more features. Sadly, the source code has since been lost.
+				</p>
+			</div>
+		</section>
+
+		<!-- Thanks -->
+		<section class="tile tile--light">
+			<div class="tile__inner text-center">
+				<h3 class="display-md thanks-word">Thank you for reading.</h3>
+				<a class="link-more" href="#top" onclick="window.scrollTo({top: 0}); return false;">Back to top</a>
+			</div>
+		</section>
+	</main>
+
 	<footer>
-		<div class="footer_nav">
-			<p class="footer_nav__link" onclick="scrollToProjectSection()">Project</p>
-			<p class="footer_nav__link" onclick="scrollToAboutSection()">About</p>
+		<div class="footer__inner">
+			<div class="footer__top">
+				<div class="footer__nav">
+					<a href="#projects">Projects</a>
+					<a href="#about">About</a>
+					<a href="tom.html">Tom</a>
+					<a href="fem.html">FPT Event Management</a>
+				</div>
+				<div class="footer_social_media">
+					<a target="_blank" href="https://www.facebook.com/tangtantai.shortdog"><img class="ic_social_media" src="image/icon-facebook.svg" alt="Facebook"></a>
+					<a target="_blank" href="https://github.com/tangtaidvlp"><img class="ic_social_media" src="image/icon-github.svg" alt="GitHub"></a>
+					<a target="_blank" href="https://www.linkedin.com/in/tommytang2106/"><img class="ic_social_media" src="image/icon-linkedin.svg" alt="LinkedIn"></a>
+				</div>
+			</div>
+			<div class="footer__bottom">
+				<p>Phone: 0795-895-430 · Email: tommytaitang@gmail.com</p>
+				<p>Icon resource: freepik.com · Copyright © 2021 Tang Tan Tai</p>
+			</div>
 		</div>
-
-		<div class="footer_social_media">
-			<a target="_blank" href="https://www.facebook.com/tangtantai.shortdog">
-				<img id="btn_facebook" class="ic_social_media" src="image/icon-facebook.svg">
-			</a>
-
-			<a target="_blank" href="https://github.com/tangtaidvlp">
-				<img id="btn_github" class="ic_social_media" src="image/icon-github.svg">
-			</a>
-
-			<a target="_blank" href="https://www.linkedin.com/in/tommytang2106/">
-				<img id="btn_linkedin" class="ic_social_media" src="image/icon-linkedin.svg">
-			</a>
-		</div>
-
-		<div class="footer_contact_infor">
-			<p>Phone: 0795-895-430</p>
-			<p>Email: tommytaitang@gmail.com</p>
-		</div>
-
-		<div class="footer_reference">
-			<p>Icon resource: https://www.freepik.com</p>
-		</div>
-
-		<p class="copy-right">Copyright © 2021 Tang Tan Tai</p>
 	</footer>
 
-	<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.3.0/jquery.min.js"></script>
 	<script src="js/index_code.js"></script>
 </body>
+</html>

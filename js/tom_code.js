@@ -1,10 +1,10 @@
-function onImageHover (imageDiv) {
+// Dim sibling screenshots while one is hovered.
+function onImageHover(imageDiv) {
     var tomImages = imageDiv.parentNode.getElementsByClassName("tom-image --js");
     for (var tomImage of tomImages) {
         if (tomImage != imageDiv) {
-            tomImage.style.opacity = "0.2";
-            console.log(tomImage);
-        } 
+            tomImage.style.opacity = "0.3";
+        }
     }
 }
 
