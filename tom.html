@@ -11,7 +11,8 @@
     <nav class="global-nav">
         <div class="global-nav__inner">
             <a class="global-nav__brand" href="index.html">Tang Tan Tai</a>
-            <ul class="global-nav__links">
+            <button class="global-nav__toggle" type="button" aria-label="Menu" aria-controls="nav-links" aria-expanded="false"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 6h16M2 14h16"/></svg></button>
+            <ul id="nav-links" class="global-nav__links">
                 <li><a href="index.html#projects">Projects</a></li>
                 <li><a class="active" href="tom.html">Tom</a></li>
                 <li><a href="fem.html">FEM</a></li>
@@ -21,11 +22,11 @@
 
     <main>
         <!-- Poster -->
-        <section class="tile tile--black project-hero">
+        <section class="tile tile--light orb orb--sea">
             <div class="tile__inner text-center">
                 <span class="eyebrow">Android application</span>
                 <h1 class="hero-display">Tom</h1>
-                <p class="lead-airy project-hero__desc">
+                <p class="project-hero__desc">
                     My two-year side project: a mobile app for managing flashcards and playing
                     with them to learn any language. It ships with an English–Vietnamese
                     dictionary of over 10,000 words.
@@ -58,7 +59,7 @@
         </section>
 
         <!-- Technology -->
-        <section class="tile tile--parchment">
+        <section class="tile tile--soft">
             <div class="tile__inner tile__inner--narrow">
                 <h2 class="display-lg tile__header">Technology.</h2>
                 <dl class="spec-list">
@@ -82,7 +83,7 @@
         </section>
 
         <!-- Basic UIs -->
-        <section class="tile tile--parchment">
+        <section class="tile tile--soft">
             <div class="tile__inner--wide">
                 <h2 class="display-lg tile__header text-center">Basic UI.</h2>
                 <div class="gallery">
@@ -107,7 +108,7 @@
         </section>
 
         <!-- Flashcard playing mode -->
-        <section class="tile tile--dark">
+        <section class="tile tile--light">
             <div class="tile__inner--wide">
                 <h2 class="display-lg tile__header text-center">Flashcard playing modes.</h2>
                 <div class="gallery">
@@ -132,7 +133,7 @@
         </section>
 
         <!-- Others UIs -->
-        <section class="tile tile--parchment">
+        <section class="tile tile--soft">
             <div class="tile__inner--wide">
                 <h2 class="display-lg tile__header text-center">Other UI.</h2>
                 <div class="gallery">
@@ -191,5 +192,6 @@
     </footer>
 
     <script src="js/tom_code.js"></script>
+    <script src="js/nav.js"></script>
 </body>
 </html>

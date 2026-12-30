@@ -14,7 +14,8 @@
 	<nav class="global-nav">
 		<div class="global-nav__inner">
 			<a class="global-nav__brand" href="index.html">Tang Tan Tai</a>
-			<ul class="global-nav__links">
+			<button class="global-nav__toggle" type="button" aria-label="Menu" aria-controls="nav-links" aria-expanded="false"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 6h16M2 14h16"/></svg></button>
+			<ul id="nav-links" class="global-nav__links">
 				<li id="nav-project" class="active"><a href="#projects">Projects</a></li>
 				<li id="nav-about"><a href="#about">About</a></li>
 				<li id="nav-achievement"><a href="#achievement-section">Achievement</a></li>
@@ -24,11 +25,11 @@
 
 	<main>
 		<!-- Hero -->
-		<section class="tile tile--light hero">
+		<section class="tile tile--light orb orb--dawn">
 			<div class="tile__inner text-center">
 				<span class="eyebrow">Portfolio</span>
 				<h1 class="hero-display">Tang Tan Tai</h1>
-				<p class="lead hero__subtitle">Fullstack Java Web Developer.</p>
+				<p class="hero__subtitle">Fullstack Java Web Developer.</p>
 				<div class="btn-row btn-row--center">
 					<a class="btn btn--primary" href="#projects">View projects</a>
 					<a class="btn btn--secondary" href="#about">About me</a>
@@ -37,10 +38,10 @@
 		</section>
 
 		<!-- Projects header -->
-		<section id="projects" class="tile tile--parchment section-intro">
+		<section id="projects" class="tile tile--soft section-intro">
 			<div class="tile__inner text-center">
 				<h2 class="display-lg">Projects.</h2>
-				<p class="lead-airy muted mb-0">Things I designed and built end to end.</p>
+				<p class="muted mb-0">Things I designed and built end to end.</p>
 			</div>
 		</section>
 
@@ -50,7 +51,7 @@
 				<div class="project-split__text">
 					<span class="eyebrow">Android application</span>
 					<h3 class="display-lg">Tom</h3>
-					<p class="lead-airy">
+					<p>
 						My two-year side project: a mobile app for managing flashcards and
 						playing with them to learn any language. It ships with an
 						English–Vietnamese dictionary of over 10,000 words.
@@ -68,11 +69,11 @@
 		</section>
 
 		<!-- FPT Event Management -->
-		<section id="fem_section" class="tile tile--dark">
+		<section id="fem_section" class="tile tile--light orb orb--sea">
 			<div class="tile__inner text-center">
 				<span class="eyebrow">Java Web application</span>
 				<h3 class="display-lg">FPT Event Management</h3>
-				<p class="lead-airy fem-intro">
+				<p class="fem-intro">
 					A team project built to prepare for our OJT. Event organizers post
 					their events, and everyone else can view and interact with them.
 				</p>
@@ -87,10 +88,10 @@
 		</section>
 
 		<!-- About -->
-		<section id="about" class="tile tile--parchment section-intro">
+		<section id="about" class="tile tile--soft section-intro">
 			<div class="tile__inner text-center">
 				<h2 class="display-lg">About.</h2>
-				<p class="lead-airy muted mb-0">A little about how I got here.</p>
+				<p class="muted mb-0">A little about how I got here.</p>
 			</div>
 		</section>
 
@@ -100,7 +101,7 @@
 				<img class="story__avatar" src="image/image-my-avatar.png" alt="Tang Tan Tai">
 				<div>
 					<span class="eyebrow">My story</span>
-					<p class="lead-airy mb-0">
+					<p class="mb-0">
 						I stepped into programming in 2016, inspired by my best friend,
 						starting with Java and Android development. About four years later,
 						in June 2021, I left mobile to focus on becoming a full-stack web developer.
@@ -111,7 +112,7 @@
 		</section>
 
 		<!-- Tech icons -->
-		<section id="tech-icon-section" class="tile tile--parchment">
+		<section id="tech-icon-section" class="tile tile--soft">
 			<div class="tile__inner text-center">
 				<h3 class="display-md tile__header">Things I know, and more.</h3>
 				<div class="tech-grid">
@@ -132,7 +133,7 @@
 		</section>
 
 		<!-- Achievement -->
-		<section id="achievement-section" class="tile tile--dark">
+		<section id="achievement-section" class="tile tile--light orb orb--dusk">
 			<div class="tile__inner text-center">
 				<span class="eyebrow">Little achievement</span>
 				<h3 class="display-lg">3rd prize, Vietnam Science and Engineering Fair.</h3>
@@ -179,5 +180,6 @@
 	</footer>
 
 	<script src="js/index_code.js"></script>
+	<script src="js/nav.js"></script>
 </body>
 </html>

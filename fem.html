@@ -11,7 +11,8 @@
     <nav class="global-nav">
         <div class="global-nav__inner">
             <a class="global-nav__brand" href="index.html">Tang Tan Tai</a>
-            <ul class="global-nav__links">
+            <button class="global-nav__toggle" type="button" aria-label="Menu" aria-controls="nav-links" aria-expanded="false"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 6h16M2 14h16"/></svg></button>
+            <ul id="nav-links" class="global-nav__links">
                 <li><a href="index.html#projects">Projects</a></li>
                 <li><a href="tom.html">Tom</a></li>
                 <li><a class="active" href="fem.html">FEM</a></li>
@@ -21,11 +22,11 @@
 
     <main>
         <!-- Poster -->
-        <section class="tile tile--black project-hero">
+        <section class="tile tile--light orb orb--dusk">
             <div class="tile__inner text-center">
                 <span class="eyebrow">Java Web application</span>
                 <h1 class="hero-display">FPT Event Management</h1>
-                <p class="lead-airy project-hero__desc">
+                <p class="project-hero__desc">
                     A team project built to prepare for our OJT. Event organizers post
                     their events, and everyone else can view and interact with them.
                 </p>
@@ -65,7 +66,7 @@
         </section>
 
         <!-- Simple working flow -->
-        <section class="tile tile--parchment">
+        <section class="tile tile--soft">
             <div class="tile__inner">
                 <h2 class="display-lg tile__header">Simple working flow.</h2>
                 <img class="product-shot flow-image" src="image/image-simple-using-flow.png" alt="Event workflow diagram">
@@ -97,10 +98,10 @@
         </section>
 
         <!-- My role -->
-        <section class="tile tile--parchment">
+        <section class="tile tile--soft">
             <div class="tile__inner tile__inner--narrow">
                 <h2 class="display-lg tile__header">My role.</h2>
-                <p class="lead-airy">Team leader and main front-end developer.</p>
+                <p>Team leader and main front-end developer.</p>
 
                 <h3 class="tagline spec-heading">As team leader, I</h3>
                 <ul class="list">
@@ -123,7 +124,7 @@
         </section>
 
         <!-- UI -->
-        <section class="tile tile--dark">
+        <section class="tile tile--light">
             <div class="tile__inner">
                 <h2 class="display-lg tile__header text-center">The UI.</h2>
                 <figure class="screen">
@@ -193,5 +194,6 @@
             </div>
         </div>
     </footer>
+    <script src="js/nav.js"></script>
 </body>
 </html>

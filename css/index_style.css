@@ -5,14 +5,8 @@ main {
 }
 
 /* Hero */
-.hero {
-    padding-top: 120px;
-    padding-bottom: 120px;
-}
-
 .hero__subtitle {
-    margin: var(--sp-sm) 0 var(--sp-xl);
-    color: var(--clr-ink-48);
+    margin: var(--sp-base) 0 var(--sp-xl);
 }
 
 /* Section intro bands */
@@ -21,7 +15,7 @@ main {
     padding-bottom: 64px;
 }
 
-.section-intro .lead-airy {
+.section-intro p {
     margin-top: var(--sp-xs);
 }
 
@@ -29,7 +23,9 @@ main {
 .btn-link {
     display: inline-flex;
     align-items: center;
-    font-size: 17px;
+    font-size: 15px;
+    font-weight: 500;
+    letter-spacing: 0;
 }
 
 /* Two-column project split */
@@ -44,7 +40,7 @@ main {
     margin-bottom: var(--sp-md);
 }
 
-.project-split__text .lead-airy {
+.project-split__text p {
     margin-bottom: var(--sp-xl);
 }
 
@@ -60,7 +56,7 @@ main {
 .phone-pair img {
     width: 42%;
     max-width: 240px;
-    background: var(--clr-canvas);
+    background: var(--clr-surface-card);
 }
 
 .phone-pair__back {
@@ -75,11 +71,10 @@ main {
 .fem-intro {
     max-width: 680px;
     margin: 0 auto var(--sp-xl);
-    color: var(--clr-on-dark-muted);
 }
 
 .fem-shot {
-    margin-top: var(--sp-section);
+    margin-top: var(--sp-xxl);
 }
 
 .fem-shot img {
@@ -92,13 +87,14 @@ main {
     grid-template-columns: 260px 1fr;
     gap: var(--sp-xxl);
     align-items: center;
+    max-width: 980px;
 }
 
 .story__avatar {
     width: 100%;
     aspect-ratio: 1 / 1;
     object-fit: cover;
-    border-radius: var(--r-lg);
+    border-radius: var(--r-pill);
 }
 
 /* Tech grid */
@@ -111,8 +107,9 @@ main {
 .tech-grid figure {
     margin: 0;
     padding: var(--sp-lg) var(--sp-sm);
-    background: var(--clr-canvas);
-    border-radius: var(--r-lg);
+    background: var(--clr-surface-card);
+    border: 1px solid var(--clr-hairline);
+    border-radius: var(--r-xl);
 }
 
 .tech-grid img {
@@ -124,8 +121,7 @@ main {
 
 .tech-grid figcaption {
     font-size: 14px;
-    letter-spacing: -0.224px;
-    color: var(--clr-ink-80);
+    letter-spacing: 0;
 }
 
 /* Achievement */
@@ -143,7 +139,6 @@ main {
 .achieve__text {
     max-width: 680px;
     margin: 0 auto;
-    color: var(--clr-on-dark-muted);
     text-align: left;
 }
 
@@ -153,18 +148,13 @@ main {
 }
 
 /* Responsive */
-@media only screen and (max-width: 1068px) {
+@media only screen and (max-width: 1024px) {
     .tech-grid {
         grid-template-columns: repeat(4, 1fr);
     }
 }
 
-@media only screen and (max-width: 834px) {
-    .hero {
-        padding-top: 88px;
-        padding-bottom: 88px;
-    }
-
+@media only screen and (max-width: 768px) {
     .project-split,
     .story {
         grid-template-columns: 1fr;
@@ -178,10 +168,6 @@ main {
     .story__avatar {
         max-width: 220px;
         margin: 0 auto;
-    }
-
-    .fem-shot {
-        margin-top: var(--sp-xxl);
     }
 
     .tech-grid {

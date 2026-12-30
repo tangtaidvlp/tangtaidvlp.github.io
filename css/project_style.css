@@ -9,19 +9,13 @@ main {
 }
 
 /* Hero */
-.project-hero {
-    padding-top: 120px;
-    padding-bottom: 120px;
-}
-
 .project-hero__desc {
     max-width: 692px;
-    margin: var(--sp-lg) auto var(--sp-xl);
-    color: var(--clr-on-dark-muted);
+    margin: var(--sp-base) auto var(--sp-xl);
 }
 
 .project-hero__shot {
-    margin-top: var(--sp-section);
+    margin-top: var(--sp-xxl);
 }
 
 .project-hero__shot img {
@@ -36,16 +30,10 @@ main {
     align-items: center;
 }
 
-.feature-split .list {
-    font-size: 21px;
-    line-height: 1.5;
-}
-
 .tom-video {
     width: 300px;
     height: 650px;
-    border: 0;
-    background: var(--clr-black);
+    background: var(--clr-ink);
 }
 
 /* Screenshot gallery */
@@ -62,21 +50,16 @@ main {
 
 .gallery img {
     width: 100%;
-    background: var(--clr-canvas);
+    background: var(--clr-surface-card);
 }
 
 .gallery figcaption,
 .screen figcaption {
     margin-top: var(--sp-md);
     font-size: 14px;
-    letter-spacing: -0.224px;
+    letter-spacing: 0;
     text-align: center;
-    color: var(--clr-ink-48);
-}
-
-.tile--dark .gallery figcaption,
-.tile--dark .screen figcaption {
-    color: var(--clr-on-dark-muted);
+    color: var(--clr-muted);
 }
 
 /* Cards */
@@ -93,15 +76,13 @@ main {
 /* Flow */
 .flow-image {
     width: 100%;
-    background: var(--clr-canvas);
+    background: var(--clr-surface-card);
     margin-bottom: var(--sp-xxl);
 }
 
 .steps {
     margin: 0;
     padding-left: 1.4em;
-    font-size: 21px;
-    line-height: 1.5;
 }
 
 .steps li {
@@ -135,29 +116,15 @@ main {
 }
 
 /* Responsive */
-@media only screen and (max-width: 1068px) {
+@media only screen and (max-width: 1024px) {
     .gallery {
         grid-template-columns: repeat(2, 1fr);
     }
 }
 
-@media only screen and (max-width: 834px) {
-    .project-hero {
-        padding-top: 88px;
-        padding-bottom: 88px;
-    }
-
-    .project-hero__shot {
-        margin-top: var(--sp-xxl);
-    }
-
+@media only screen and (max-width: 768px) {
     .feature-split {
         grid-template-columns: 1fr;
-    }
-
-    .feature-split .list,
-    .steps {
-        font-size: 17px;
     }
 
     .tom-video {
