@@ -434,6 +434,7 @@ footer {
 
 .footer__nav {
     display: flex;
+    flex-wrap: wrap;
     gap: var(--sp-lg);
 }
 
