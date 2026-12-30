@@ -37,84 +37,70 @@
 			</div>
 		</section>
 
-		<!-- Projects header -->
-		<section id="projects" class="tile tile--soft section-intro">
-			<div class="tile__inner text-center">
-				<h2 class="display-lg">Projects.</h2>
-				<p class="muted mb-0">Things I designed and built end to end.</p>
-			</div>
-		</section>
-
-		<!-- Tom -->
-		<section id="tom_section" class="tile tile--light">
-			<div class="tile__inner project-split">
-				<div class="project-split__text">
-					<span class="eyebrow">Android application</span>
-					<h3 class="display-lg">Tom</h3>
-					<p>
-						My two-year side project: a mobile app for managing flashcards and
-						playing with them to learn any language. It ships with an
-						English–Vietnamese dictionary of over 10,000 words.
-					</p>
-					<div class="btn-row">
-						<a class="btn btn--primary" href="tom.html">Learn more</a>
-						<a class="link-more btn-link" href="https://github.com/tangtaidvlp/Tom" target="_blank">View source</a>
-					</div>
+		<!-- Projects -->
+		<section id="projects" class="tile tile--soft">
+			<div class="tile__inner">
+				<div class="tile__header">
+					<h2 class="display-lg">Projects</h2>
+					<p class="muted mb-0">Things I designed and built end to end.</p>
 				</div>
-				<div class="project-split__media phone-pair">
-					<img class="product-shot phone-pair__front" src="image/tom-yellow-image.png" alt="Tom puzzle mode screen">
-					<img class="product-shot phone-pair__back" src="image/tom-blue-image.png" alt="Tom flashcard screen">
+				<div class="project-grid">
+					<article class="project-card">
+						<div class="project-card__media project-card__media--phones orb orb--dawn">
+							<img class="product-shot" src="image/tom-yellow-image.png" alt="Tom puzzle mode screen">
+							<img class="product-shot" src="image/tom-blue-image.png" alt="Tom flashcard screen">
+						</div>
+						<div class="project-card__body">
+							<span class="eyebrow">Android application</span>
+							<h3 class="display-sm">Tom</h3>
+							<p>
+								My two-year side project: a mobile app for managing flashcards and
+								playing with them to learn any language. It ships with an
+								English–Vietnamese dictionary of over 10,000 words.
+							</p>
+							<div class="btn-row">
+								<a class="btn btn--primary" href="tom.html" aria-label="Learn more about Tom">Learn more</a>
+								<a class="btn btn--secondary" href="https://github.com/tangtaidvlp/Tom" target="_blank" aria-label="View Tom source code">View source</a>
+							</div>
+						</div>
+					</article>
+					<article class="project-card">
+						<div class="project-card__media orb orb--sea">
+							<img class="product-shot" src="image/fem_main_image.png" alt="FPT Event Management news feed">
+						</div>
+						<div class="project-card__body">
+							<span class="eyebrow">Java Web application</span>
+							<h3 class="display-sm">FPT Event Management</h3>
+							<p>
+								A team project built to prepare for our OJT. Event organizers post
+								their events, and everyone else can view and interact with them.
+							</p>
+							<div class="btn-row">
+								<a class="btn btn--primary" href="fem.html" aria-label="Learn more about FPT Event Management">Learn more</a>
+								<a class="btn btn--secondary" href="https://github.com/SWP-Group1/EventManagement" target="_blank" aria-label="View FPT Event Management source code">View source</a>
+							</div>
+						</div>
+					</article>
 				</div>
-			</div>
-		</section>
-
-		<!-- FPT Event Management -->
-		<section id="fem_section" class="tile tile--light orb orb--sea">
-			<div class="tile__inner text-center">
-				<span class="eyebrow">Java Web application</span>
-				<h3 class="display-lg">FPT Event Management</h3>
-				<p class="fem-intro">
-					A team project built to prepare for our OJT. Event organizers post
-					their events, and everyone else can view and interact with them.
-				</p>
-				<div class="btn-row btn-row--center">
-					<a class="btn btn--primary" href="fem.html">Learn more</a>
-					<a class="link-more btn-link" href="https://github.com/SWP-Group1/EventManagement" target="_blank">View source</a>
-				</div>
-			</div>
-			<div class="tile__inner--wide fem-shot">
-				<img class="product-shot" src="image/fem_main_image.png" alt="FPT Event Management news feed">
 			</div>
 		</section>
 
 		<!-- About -->
-		<section id="about" class="tile tile--soft section-intro">
-			<div class="tile__inner text-center">
-				<h2 class="display-lg">About.</h2>
-				<p class="muted mb-0">A little about how I got here.</p>
-			</div>
-		</section>
-
-		<!-- My story -->
-		<section id="about-me-section" class="tile tile--light">
-			<div class="tile__inner story">
-				<img class="story__avatar" src="image/image-my-avatar.png" alt="Tang Tan Tai">
-				<div>
-					<span class="eyebrow">My story</span>
-					<p class="mb-0">
-						I stepped into programming in 2016, inspired by my best friend,
-						starting with Java and Android development. About four years later,
-						in June 2021, I left mobile to focus on becoming a full-stack web developer.
-						I'm new to the web, but my experience so far tells me I can get where I want to go.
-					</p>
+		<section id="about" class="tile tile--light">
+			<div class="tile__inner">
+				<div class="story">
+					<img class="story__avatar" src="image/image-my-avatar.png" alt="Tang Tan Tai">
+					<div>
+						<h2 class="display-lg">About</h2>
+						<p class="mb-0">
+							I stepped into programming in 2016, inspired by my best friend,
+							starting with Java and Android development. About four years later,
+							in June 2021, I left mobile to focus on becoming a full-stack web developer.
+							I'm new to the web, but my experience so far tells me I can get where I want to go.
+						</p>
+					</div>
 				</div>
-			</div>
-		</section>
-
-		<!-- Tech icons -->
-		<section id="tech-icon-section" class="tile tile--soft">
-			<div class="tile__inner text-center">
-				<h3 class="display-md tile__header">Things I know, and more.</h3>
+				<h3 class="display-sm skills-heading">Technologies I Work With</h3>
 				<div class="tech-grid">
 					<figure><img src="image/icon-java.png" alt=""><figcaption>Java</figcaption></figure>
 					<figure><img src="image/icon-spring.png" alt=""><figcaption>Spring</figcaption></figure>
@@ -133,25 +119,30 @@
 		</section>
 
 		<!-- Achievement -->
-		<section id="achievement-section" class="tile tile--light orb orb--dusk">
-			<div class="tile__inner text-center">
-				<span class="eyebrow">Little achievement</span>
-				<h3 class="display-lg">3rd prize, Vietnam Science and Engineering Fair.</h3>
-				<img class="product-shot achieve__image" src="image/image-my-archievement.png" alt="Science fair award">
-				<p class="achieve__text">
-					We won with a learning-support mobile app. My friend built a Firebase news feed
-					where students post and everyone can read. I built the rest: chemical-equation search
-					(by crawling data from a website), a function-graph plotter on Android Canvas,
-					an equation solver, and a few more features. Sadly, the source code has since been lost.
-				</p>
+		<section id="achievement-section" class="tile tile--soft">
+			<div class="tile__inner achievement">
+				<div>
+					<h2 class="display-lg">Achievement</h2>
+					<h3 class="display-sm">3rd Prize, Vietnam Science and Engineering Fair</h3>
+					<p class="mb-0">
+						We won with a learning-support mobile app. My friend built a Firebase news feed
+						where students post and everyone can read. I built the rest: chemical-equation search
+						(by crawling data from a website), a function-graph plotter on Android Canvas,
+						an equation solver, and a few more features. Sadly, the source code has since been lost.
+					</p>
+				</div>
+				<img class="product-shot" src="image/image-my-archievement.png" alt="Science fair award certificate">
 			</div>
 		</section>
 
-		<!-- Thanks -->
-		<section class="tile tile--light">
+		<!-- Contact -->
+		<section class="tile tile--light orb orb--dusk">
 			<div class="tile__inner text-center">
-				<h3 class="display-md thanks-word">Thank you for reading.</h3>
-				<a class="link-more" href="#top" onclick="window.scrollTo({top: 0}); return false;">Back to top</a>
+				<h2 class="display-lg closing__title">Get in Touch</h2>
+				<div class="btn-row btn-row--center">
+					<a class="btn btn--primary" href="mailto:tommytaitang@gmail.com">Email me</a>
+					<a class="btn btn--secondary" href="https://www.linkedin.com/in/tommytang2106/" target="_blank">LinkedIn</a>
+				</div>
 			</div>
 		</section>
 	</main>
@@ -173,7 +164,7 @@
 				</div>
 			</div>
 			<div class="footer__bottom">
-				<p>Phone: 0795-895-430 · Email: tommytaitang@gmail.com</p>
+				<p>Phone: <a href="tel:+84795895430">0795-895-430</a> · Email: <a href="mailto:tommytaitang@gmail.com">tommytaitang@gmail.com</a></p>
 				<p>Icon resource: freepik.com · Copyright © 2021 Tang Tan Tai</p>
 			</div>
 		</div>

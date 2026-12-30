@@ -125,17 +125,9 @@ a:hover {
     letter-spacing: -0.36px;
 }
 
-.display-md {
-    font-size: 32px;
-    line-height: 1.13;
-    letter-spacing: -0.32px;
-}
-
-.tagline {
-    font-family: var(--ff-text);
-    font-size: 20px;
-    font-weight: 500;
-    line-height: 1.35;
+.display-sm {
+    font-size: 24px;
+    line-height: 1.2;
 }
 
 .eyebrow {
@@ -183,10 +175,11 @@ a:hover {
 }
 
 .global-nav__links a {
-    font-size: 15px;
-    font-weight: 500;
+    font-size: 12px;
+    font-weight: 600;
     line-height: 1.4;
-    letter-spacing: 0;
+    letter-spacing: 0.96px;
+    text-transform: uppercase;
     color: var(--clr-muted);
 }
 
@@ -230,6 +223,10 @@ a:hover {
 
 .tile__header {
     margin-bottom: var(--sp-xxl);
+}
+
+.closing__title {
+    margin-bottom: var(--sp-lg);
 }
 
 .muted {
@@ -313,11 +310,6 @@ a:hover {
     justify-content: center;
 }
 
-/* Inline chevron link: "Learn more >" */
-.link-more::after {
-    content: " \203A";
-}
-
 /* Product imagery */
 .product-shot {
     border: 1px solid var(--clr-hairline);
@@ -375,7 +367,8 @@ footer {
     font-size: 15px;
     letter-spacing: 0.15px;
     line-height: 1.47;
-    padding: 64px 48px;
+    padding: 64px 24px;
+    border-top: 1px solid var(--clr-hairline);
 }
 
 .footer__inner {
@@ -491,8 +484,7 @@ footer {
         letter-spacing: -0.32px;
     }
 
-    .display-lg,
-    .display-md {
+    .display-lg {
         font-size: 28px;
     }
 
